@@ -6,6 +6,7 @@
     --black_shadow: #451D00;
     --black_shadow15: #451D0026;
     --white: #FFFFFF;
+    --active-orange: #dd4d00;
 }
 
 *,
@@ -121,6 +122,7 @@ main{
     font-size: 24px;
     gap: 10px;
     padding: 16px 40px 16px 40px;
+    line-height: 0;
 }
 .card__price{
     font-family: var(--main-font-family);
@@ -131,5 +133,98 @@ main{
     display: flex;
     justify-content: center;
     gap: auto;
+}
+.card_btn:active{
+    background-color: var(--active-orange);
+}
+.card_btn:hover{
+    background-color: var(--active-orange);
+    display: inline-block;
+    transition: 0.5s;
+}
+.card_btn:focus{
+    background-color: var(--active-orange);
+}
+.catalog_btn:hover{
+    background-color: var(--active-orange);
+    display: inline-block;
+    transition: 0.5s;
+}
+.catalog_btn:active{
+    background-color: var(--active-orange);
+}
+.catalog_btn:focus{
+    background-color: var(--active-orange);
+}
+.feedback .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 52px;
+}
+.feedback__intro h2{
+    color:var(--black);
+    font-size: 90px;
+    font-weight: 500;
+    font-family: var(--main-font-family);
     
 }
+.feedback__intro img{
+    width: 100%;
+    height: 448px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+.feedback__intro{
+    width: 600px;
+}
+.feedback__main {
+    width: 600px;
+
+}
+.form__submit{
+    background-color: var(--orange);
+    border: 0;
+    width: 600px;
+    height: 76px;
+    color: var(--white);
+    padding: 20px 100px 20px 100px;
+    gap: 10px;
+    border-radius: 8px;
+    line-height: 0;
+    font-size: 30px;
+    font-weight: 600;
+    font-family: var(--main-font-family);
+}
+.form__submit:hover{
+    background-color: var(--active-orange);
+    display: inline-block;
+    transition: 0.5s;
+}
+.form__submit:active, .form__submit:focus{
+    background-color: var(--active-orange);
+}
+.form__elem{
+    border-color:var(--orange);
+    
+    border-radius: 4px;
+    width: 600px;
+}
+.feedback__form{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    
+}
+.feedback__form input{
+    width: 600px;
+    height: 84px;
+}
+.feedback__form textarea{
+    width: 600px;
+    height: 220px;
+    padding: 30px 20px 30px 20px;
+    gap: 484px;
+    resize: none;
+}
+
